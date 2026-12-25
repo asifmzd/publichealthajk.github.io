@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://asifmzd.github.io/publichealthajk.github.io/sitemap.xml
